@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Inventory App</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Inventory App</h1>
+
+        <section class="form-section">
+            <h2>Add / Update Product</h2>
+            <form id="product-form">
+                <input type="number" placeholder="ID (for Get)" id="product-id">
+                <input type="text" placeholder="Name" id="name" required>
+                <input type="number" placeholder="Price" id="price" required>
+                <input type="number" placeholder="Quantity" id="quantity" required>
+                <button type="button" id="get-btn">Get Product</button>
+                <button type="submit" id="add-btn">Add Product</button>
+                <button type="button" id="update-btn" style="display:none;">Update Product</button>
+                <button type="button" id="clear-btn">Clear</button>
+            </form>
+            <p id="message" class="message"></p>
+        </section>
+
+        <section class="list-section">
+            <h2>All Products</h2>
+            <button id="refresh-btn">Refresh Products</button>
+            <div id="loading">Loading products...</div>
+            <table id="products-table" style="display:none;">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Name</th>
+                        <th>Price</th>
+                        <th>Quantity</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="product-list"></tbody>
+            </table>
+        </section>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
